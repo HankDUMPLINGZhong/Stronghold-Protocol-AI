@@ -13,7 +13,8 @@ with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=
     for f in sorted(bundle.rglob('*')):
         if not f.is_file():continue
         info=zipfile.ZipInfo(name+'/'+f.relative_to(bundle).as_posix(),date_time=(2026,10,17,0,0,0))
-        info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16
+        if f.suffix=='.sh':info.create_system=3
+        info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=(0o100755 if f.suffix=='.sh' else 0o100644)<<16
         z.writestr(info,f.read_bytes())
 checksum=hashlib.sha256(archive.read_bytes()).hexdigest()
 archive.with_suffix('.zip.sha256').write_text(checksum+'  '+archive.name+'\n',encoding='utf-8')

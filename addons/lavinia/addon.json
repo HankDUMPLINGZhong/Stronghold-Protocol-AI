@@ -1,7 +1,7 @@
 {
   "id": "ai-lavinia",
   "name": "AI·拉维妮娅",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "unofficial": true,
   "upstream": "f07b8965061bbc311ad7aa815879b09264a1e47d",
   "policy": "sha256:90234e512c05e712e021738e9723ae5313e8d39501196b1279d31ddb63acbb9c",
@@ -1377,8 +1377,12 @@
   },
   "sourceRoot": "releases/lavinia-v0.3.0/source",
   "validation": {
-    "sourceReport": "benchmarks/release-20261029-source-verification.json",
-    "releaseReport": "benchmarks/release-20261029-validation.json"
+    "packagingReport": "benchmarks/linux-installers-20261102-validation.json",
+    "inheritedRelease": "lavinia-v0.3.0",
+    "inheritedValidation": {
+      "sourceReport": "benchmarks/release-20261029-source-verification.json",
+      "releaseReport": "benchmarks/release-20261029-validation.json"
+    }
   },
   "soloPolicies": {
     "HARD": "late-key-value",
@@ -1414,10 +1418,11 @@
     "common/extended-host.mjs": "3948d8fb64d6f8eeb89ced0ff7ccc1d0e6e5314fe8b5ac280748105a8dcbad0a",
     "common/legacy.mjs": "c3c8ee356a9ab84d7a6dcd428282654439e69e18a435150b116ca835d85f324d",
     "install.mjs": "8c9c42a0cd10ee279029320c6e531d267dee614c26bdd154d81891c9bc960ba2",
-    "README.md": "939a733210be8f8199b259b3e75b394b4da20a94968e7998a9f8a8d66026b256",
-    "CHANGELOG.md": "81abcf1b90841f29e1c8772e57759cbb3c847961eb058f8bcd0559d9021b0eba",
+    "README.md": "56714741a406b1a81bb04696179e6a2a6dbcc2cc78db51701e9986e136b3e02b",
+    "CHANGELOG.md": "e4fbeecdc0bbe27273e4be313633f44a118acfa5c1266b77e9b58056ce0b7824",
     "安装插件.bat": "ff0e786adf6159abe0e3ed07760831d645c43e12a625ce86f2827771bb00132a",
     "install-windows.ps1": "0c54303c1c0c11be60842be42cdaf7efe2e6ac1491caaa7e3b4a95d71af17c58",
+    "install-linux.sh": "a4be7ddf7de3746523527609c6d3218ecd6f1eff3d86ce123713db60099c2d12",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
   "origins": {
@@ -4765,5 +4770,11 @@
     "solo": "solo-abyss-r4-withdrawal-pairs-end-rewards",
     "two": "two-end-rewards-four16-20261029",
     "four": "four-owned-bench-pool-phase16-20261029"
+  },
+  "previousRelease": "lavinia-v0.3.0",
+  "releaseChanges": {
+    "scope": "Linux installer packaging only",
+    "policyUnchanged": true,
+    "computationUnchanged": true
   }
 }

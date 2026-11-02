@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-02",
+  "scope": "Linux installer packaging; unchanged adopted policies, runtime payloads and benchmarks.",
+  "versions": {
+    "arturia": "0.3.1",
+    "lavinia": "0.3.1",
+    "zumama": "0.2.1"
+  },
+  "sourceComparisons": [
+    {
+      "id": "arturia",
+      "from": "0.3.0",
+      "to": "0.3.1",
+      "filesUnchanged": true,
+      "sourcesUnchanged": true,
+      "policyUnchanged": true,
+      "sharedRuntimeUnchanged": true,
+      "baselineUnchanged": true
+    },
+    {
+      "id": "lavinia",
+      "from": "0.3.0",
+      "to": "0.3.1",
+      "filesUnchanged": true,
+      "sourcesUnchanged": true,
+      "policyUnchanged": true,
+      "sharedRuntimeUnchanged": true,
+      "baselineUnchanged": true
+    },
+    {
+      "id": "zumama",
+      "from": "0.2.0",
+      "to": "0.2.1",
+      "filesUnchanged": true,
+      "sourcesUnchanged": true,
+      "policyUnchanged": true,
+      "sharedRuntimeUnchanged": true,
+      "baselineUnchanged": true
+    }
+  ],
+  "status": "local-package-verification-passed; native Linux release CI required before publication",
+  "mainInstallationModified": false,
+  "localVerificationPassed": true,
+  "localVerificationScope": "Complete unit/package suite, frozen policy/runtime/baseline equality and ZIP manifest/permissions checks; native Linux installation/upgrade is gated separately by release CI.",
+  "unitTests": {
+    "tests": 40,
+    "pass": 40,
+    "fail": 0,
+    "skipped": 0,
+    "environment": "Windows Node.js 24 + Git Bash"
+  },
+  "archives": [
+    {
+      "id": "arturia",
+      "version": "0.3.1",
+      "archive": "AI-Arturia-v0.3.1.zip",
+      "size": 2040874,
+      "sha256": "96ba47822f6763eba1f7c8d52223e948746692ea133de41449516853f914f499",
+      "allHashesVerified": true,
+      "linuxExecutable": true
+    },
+    {
+      "id": "lavinia",
+      "version": "0.3.1",
+      "archive": "AI-Lavinia-v0.3.1.zip",
+      "size": 2133901,
+      "sha256": "837c5d89adcbbf3da6e883524dae161b324d96ebb1d88d4e1e51de6a01fca03e",
+      "allHashesVerified": true,
+      "linuxExecutable": true
+    },
+    {
+      "id": "zumama",
+      "version": "0.2.1",
+      "archive": "AI-Zumama-v0.2.1.zip",
+      "size": 1375459,
+      "sha256": "01ce4bfaa99204d063ff577229319b5ed6648dfb71b202a31570d9ce0c19b06b",
+      "allHashesVerified": true,
+      "linuxExecutable": true
+    }
+  ],
+  "requiredCI": {
+    "workflow": "Verify strategy release",
+    "hosts": 5,
+    "linuxLauncherStep": "Verify Linux launcher installation, coexistence, upgrade and restoration",
+    "mustSucceedBeforePublishing": true
+  }
+}

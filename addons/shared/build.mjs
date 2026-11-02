@@ -68,6 +68,12 @@ export function buildPersona(id, output, release, { record = false } = {}) {
   for (const name of ['install.mjs', 'README.md', 'CHANGELOG.md', '安装插件.bat', 'install-windows.ps1']) {
     const bytes = fs.readFileSync(historical ? resolve(portableSnapshot, name) : resolve(here, name)); put(name, bytes); portableFiles[name] = sha(bytes);
   }
+  // New releases record the launcher; existing published bundles stay byte-identical.
+  const linuxSnapshot = resolve(portableSnapshot, 'install-linux.sh');
+  if (record || fs.existsSync(linuxSnapshot)) {
+    const bytes = fs.readFileSync(fs.existsSync(linuxSnapshot) ? linuxSnapshot : resolve(repo, 'install-linux.sh'));
+    put('install-linux.sh', bytes); portableFiles['install-linux.sh'] = sha(bytes);
+  }
   const license = fs.readFileSync(resolve(repo, 'LICENSE')); put('LICENSE', license); portableFiles.LICENSE = sha(license);
   for (const [name, expected] of Object.entries(frozen.sharedRuntime.files)) {
     const computeRoot = frozen.sharedRuntime.version === '1.0.0' ? 'releases/shared-runtime-v1.0.0/compute' : 'addons/shared/compute';

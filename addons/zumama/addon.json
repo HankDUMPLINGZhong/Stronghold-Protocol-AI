@@ -1,7 +1,7 @@
 {
   "id": "ai-zumama",
   "name": "AI·祖玛玛",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "hostApi": 1,
   "unofficial": true,
   "upstream": "f07b8965061bbc311ad7aa815879b09264a1e47d",
@@ -766,10 +766,11 @@
     "common/extended-host.mjs": "3948d8fb64d6f8eeb89ced0ff7ccc1d0e6e5314fe8b5ac280748105a8dcbad0a",
     "common/legacy.mjs": "c3c8ee356a9ab84d7a6dcd428282654439e69e18a435150b116ca835d85f324d",
     "install.mjs": "8c9c42a0cd10ee279029320c6e531d267dee614c26bdd154d81891c9bc960ba2",
-    "README.md": "ae3ad312b478d6efed203a262ff110bdeb9771b46af03e12430967de26547f7f",
-    "CHANGELOG.md": "f9fcef8e587a2c2d4ebd0ac1505f7891622c1795c3b158e5d377e6c54b14aa4b",
+    "README.md": "53c3747c67c50e401ae45af21a5c0a513519a1f70245580495cad39f21136dd3",
+    "CHANGELOG.md": "e92cc7c93ee29cbf85736485f1a8a9cc681e15f19d131f0d56eca0d648600b20",
     "安装插件.bat": "bcd85cd302033fea85dc312a7f4a0c3ecd54936728bb97864eac1a6747ea51be",
     "install-windows.ps1": "8f471dca97b9d0079ea534f4632259f491dc29b4017993d3c934b4d321551ea7",
+    "install-linux.sh": "a4be7ddf7de3746523527609c6d3218ecd6f1eff3d86ce123713db60099c2d12",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
   "compatibilityFix": "issue-2-upstream-0.3.3",
@@ -2274,12 +2275,22 @@
   "computationNote": "Validated shared execution API 1; complete-context cache; paused prototypes excluded.",
   "managerVersion": 2,
   "validation": {
-    "sourceReport": "benchmarks/release-20261029-source-verification.json",
-    "releaseReport": "benchmarks/release-20261029-validation.json"
+    "packagingReport": "benchmarks/linux-installers-20261102-validation.json",
+    "inheritedRelease": "zumama-v0.2.0",
+    "inheritedValidation": {
+      "sourceReport": "benchmarks/release-20261029-source-verification.json",
+      "releaseReport": "benchmarks/release-20261029-validation.json"
+    }
   },
   "adoptedBaselineIds": {
     "solo": "sargon-pepe-split-budget-lp-28-15",
     "two": "zumama-own-communicator-reward-20-20",
     "four": "zumama-own-communicator-reward-20-20"
+  },
+  "previousRelease": "zumama-v0.2.0",
+  "releaseChanges": {
+    "scope": "Linux installer packaging only",
+    "policyUnchanged": true,
+    "computationUnchanged": true
   }
 }

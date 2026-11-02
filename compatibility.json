@@ -2,9 +2,9 @@
   "schema": 1,
   "checkedAt": "2026-10-29",
   "plugins": {
-    "arturia": "0.3.0",
-    "lavinia": "0.3.0",
-    "zumama": "0.2.0"
+    "arturia": "0.3.1",
+    "lavinia": "0.3.1",
+    "zumama": "0.2.1"
   },
   "hosts": [
     {
@@ -478,5 +478,5 @@
     "independentInstallUpgradeRemoval": true,
     "legacyJournalsSupported": true
   },
-  "latestReleaseValidation": "benchmarks/arturia-v0.3.0-validation.json"
+  "latestReleaseValidation": "benchmarks/linux-installers-20261102-validation.json"
 }

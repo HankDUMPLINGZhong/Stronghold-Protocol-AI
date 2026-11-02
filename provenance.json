@@ -562,5 +562,24 @@
     "laviniaVerification": "benchmarks/lavinia-v0.2.2-source-verification.json",
     "sourceVerification": "benchmarks/release-20261029-source-verification.json",
     "arturiaSourceVerification": "benchmarks/arturia-v0.3.0-source-verification.json"
+  },
+  "latestPackagingRelease": {
+    "date": "2026-11-02",
+    "report": "benchmarks/linux-installers-20261102-validation.json",
+    "releases": {
+      "arturia": "releases/arturia-v0.3.1.json",
+      "lavinia": "releases/lavinia-v0.3.1.json",
+      "zumama": "releases/zumama-v0.2.1.json"
+    },
+    "inheritedPolicyBaselines": {
+      "date": "2026-10-29",
+      "arturia": "releases/arturia-v0.3.0.json",
+      "zumama": "releases/zumama-v0.2.0.json",
+      "verification": "benchmarks/release-20261027-source-verification.json",
+      "lavinia": "releases/lavinia-v0.3.0.json",
+      "laviniaVerification": "benchmarks/lavinia-v0.2.2-source-verification.json",
+      "sourceVerification": "benchmarks/release-20261029-source-verification.json",
+      "arturiaSourceVerification": "benchmarks/arturia-v0.3.0-source-verification.json"
+    }
   }
 }

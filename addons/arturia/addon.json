@@ -1,6 +1,6 @@
 {
   "id": "ai-arturia",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "unofficial": true,
   "upstream": "f07b8965061bbc311ad7aa815879b09264a1e47d",
   "policy": "sha256:010f073287162dcb031907648c330f2f4e4b5f33e7fcad8d6a9b8ef941b88ad1",
@@ -1333,11 +1333,15 @@
   "sourceRoot": "releases/arturia-v0.3.0/source",
   "policySource": "Latest adopted two-player and four-player immutable snapshots, complete source manifests verified. Solo and unmeasured modes retain v0.2.6 policy; stopped experiments excluded.",
   "validation": {
-    "sourceReport": "benchmarks/arturia-v0.3.0-source-verification.json",
-    "releaseReport": "benchmarks/arturia-v0.3.0-validation.json",
-    "decisionReport": "benchmarks/arturia-v0.3.0-decision-verification.json",
-    "publishedMultiplayerMatches": 112,
-    "soloInheritedFrom": "arturia-v0.2.6"
+    "packagingReport": "benchmarks/linux-installers-20261102-validation.json",
+    "inheritedRelease": "arturia-v0.3.0",
+    "inheritedValidation": {
+      "sourceReport": "benchmarks/arturia-v0.3.0-source-verification.json",
+      "releaseReport": "benchmarks/arturia-v0.3.0-validation.json",
+      "decisionReport": "benchmarks/arturia-v0.3.0-decision-verification.json",
+      "publishedMultiplayerMatches": 112,
+      "soloInheritedFrom": "arturia-v0.2.6"
+    }
   },
   "coopPolicyObject": "coop-prep-fin-helm-separate",
   "hostApi": 1,
@@ -1385,10 +1389,11 @@
     "common/extended-host.mjs": "3948d8fb64d6f8eeb89ced0ff7ccc1d0e6e5314fe8b5ac280748105a8dcbad0a",
     "common/legacy.mjs": "c3c8ee356a9ab84d7a6dcd428282654439e69e18a435150b116ca835d85f324d",
     "install.mjs": "8c9c42a0cd10ee279029320c6e531d267dee614c26bdd154d81891c9bc960ba2",
-    "README.md": "97c435eadd6dbbfeb57f582162e37f117f4c8b8cd101e4a2be45122d4c73ae7c",
-    "CHANGELOG.md": "8555ce599518c438a82e7fb02ecb66c43c7098e76578ffb504b82aad0f47dcd6",
+    "README.md": "0c445be1f9d12eef00171d9effed29602b7dc2113887e46090e73c2febf403cf",
+    "CHANGELOG.md": "7c5e2abc5ef2f3b778b9a7ac6c9ffce3bd49b88f4ae9783806044cfc49d435d0",
     "安装插件.bat": "fc13b6f9ac1eb5c143fa2d630a17439349aeda88fadf0909237881d4399f4623",
     "install-windows.ps1": "2d056614489df31d16cf87d08296f1801c44178045b04ddbf51ab2c95ed65794",
+    "install-linux.sh": "a4be7ddf7de3746523527609c6d3218ecd6f1eff3d86ce123713db60099c2d12",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
   "entries": {
@@ -4286,5 +4291,11 @@
   },
   "baselineDate": "2026-10-29",
   "computationNote": "Validated shared execution API 1; complete-context cache; paused prototypes excluded.",
-  "managerVersion": 2
+  "managerVersion": 2,
+  "previousRelease": "arturia-v0.3.0",
+  "releaseChanges": {
+    "scope": "Linux installer packaging only",
+    "policyUnchanged": true,
+    "computationUnchanged": true
+  }
 }

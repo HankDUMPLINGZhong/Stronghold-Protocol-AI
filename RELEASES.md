@@ -8,7 +8,8 @@
 
 | 版本 | 下载 | 说明与校验 |
 |---|---|---|
-| **v0.2.0 · 当前版** | [AI-Zumama-v0.2.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.2.0/AI-Zumama-v0.2.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.2.0) |
+| **v0.2.1 · 当前版** | [AI-Zumama-v0.2.1.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.2.1/AI-Zumama-v0.2.1.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.2.1) |
+| v0.2.0 | [AI-Zumama-v0.2.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.2.0/AI-Zumama-v0.2.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.2.0) |
 | v0.1.2 | [AI-Zumama-v0.1.2.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.1.2/AI-Zumama-v0.1.2.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.1.2) |
 | v0.1.1 | [AI-Zumama-v0.1.1.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.1.1/AI-Zumama-v0.1.1.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.1.1) |
 | v0.1.0 | [AI-Zumama-v0.1.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.1.0/AI-Zumama-v0.1.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.1.0) |
@@ -21,7 +22,8 @@
 
 | 版本 | 下载 | 说明与校验 |
 |---|---|---|
-| **v0.3.0 · 当前版** | [AI-Arturia-v0.3.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.3.0/AI-Arturia-v0.3.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.3.0) |
+| **v0.3.1 · 当前版** | [AI-Arturia-v0.3.1.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.3.1/AI-Arturia-v0.3.1.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.3.1) |
+| v0.3.0 | [AI-Arturia-v0.3.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.3.0/AI-Arturia-v0.3.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.3.0) |
 | v0.2.6 | [AI-Arturia-v0.2.6.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.2.6/AI-Arturia-v0.2.6.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.2.6) |
 | v0.2.5 | [AI-Arturia-v0.2.5.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.2.5/AI-Arturia-v0.2.5.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.2.5) |
 | v0.2.4 | [AI-Arturia-v0.2.4.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.2.4/AI-Arturia-v0.2.4.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.2.4) |
@@ -42,7 +44,8 @@
 
 | 版本 | 下载 | 说明与校验 |
 |---|---|---|
-| **v0.3.0 · 当前版** | [AI-Lavinia-v0.3.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.3.0/AI-Lavinia-v0.3.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.3.0) |
+| **v0.3.1 · 当前版** | [AI-Lavinia-v0.3.1.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.3.1/AI-Lavinia-v0.3.1.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.3.1) |
+| v0.3.0 | [AI-Lavinia-v0.3.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.3.0/AI-Lavinia-v0.3.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.3.0) |
 | v0.2.2 | [AI-Lavinia-v0.2.2.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.2.2/AI-Lavinia-v0.2.2.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.2.2) |
 | v0.2.1 | [AI-Lavinia-v0.2.1.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.2.1/AI-Lavinia-v0.2.1.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.2.1) |
 | v0.2.0 | [AI-Lavinia-v0.2.0.zip](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.2.0/AI-Lavinia-v0.2.0.zip) | [发行说明](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.2.0) |

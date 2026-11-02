@@ -6,23 +6,31 @@
 
 | AI 队友 | 固定开局 | 当前版本 | 安装包与说明 |
 |---|---|---|---|
-| 祖玛玛（森蚺） | 佩佩／萨尔贡 | v0.2.0 | [下载 ZIP](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.2.0/AI-Zumama-v0.2.0.zip) · [发行说明与校验](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.2.0) |
-| 阿尔图罗（图图） | 潘格尼尼／拉特兰 | v0.3.0 | [下载 ZIP](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.3.0/AI-Arturia-v0.3.0.zip) · [发行说明与校验](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.3.0) |
-| 拉维妮娅（斥罪） | 贾维／叙拉古 | v0.3.0 | [下载 ZIP](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.3.0/AI-Lavinia-v0.3.0.zip) · [发行说明与校验](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.3.0) |
+| 祖玛玛（森蚺） | 佩佩／萨尔贡 | v0.2.1 | [下载 ZIP](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/zumama-v0.2.1/AI-Zumama-v0.2.1.zip) · [发行说明与校验](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/zumama-v0.2.1) |
+| 阿尔图罗（图图） | 潘格尼尼／拉特兰 | v0.3.1 | [下载 ZIP](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/arturia-v0.3.1/AI-Arturia-v0.3.1.zip) · [发行说明与校验](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/arturia-v0.3.1) |
+| 拉维妮娅（斥罪） | 贾维／叙拉古 | v0.3.1 | [下载 ZIP](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/download/lavinia-v0.3.1/AI-Lavinia-v0.3.1.zip) · [发行说明与校验](https://github.com/HankDUMPLINGZhong/Stronghold-Protocol-AI/releases/tag/lavinia-v0.3.1) |
 
 [全部版本与分类下载](RELEASES.md) · [版本记录](CHANGELOG.md) · [宿主兼容记录](compatibility.json)
 
 ## 开始使用
 
 1. **关闭游戏服务**，解压下载的 ZIP。
-2. 将插件文件夹放在游戏根目录或便携版启动脚本旁，双击 **安装插件.bat**；也可由安装器手动选择游戏目录。
+2. Windows：将插件文件夹放在游戏根目录或便携版启动脚本旁，双击 **安装插件.bat**。Linux：在解压后的插件文件夹执行随包的 **install-linux.sh**，命令见下方。
 3. 重启游戏服务并刷新浏览器，在等待室选择 **添加精英干员 → 对应 AI**。
 
 只需房主安装，每房间每位精英各限一名。普通“添加 AI 队友”继续使用原版 AI；精英使用对应干员的精二头像。安装祖玛玛后，精英菜单最多显示两项，其余滚动，键盘也能选择全部项目。
 
-图图 v0.3.0、祖玛玛 v0.2.0 与拉维妮娅 v0.3.0 均使用最新采用基线，沿用安全公共计算层。三款可独立升级并保留其他插件，共用模块自动安装、复用兼容版本并防止降级。请保留 `.ai-addons/install.json` 恢复记录。
+图图 v0.3.1、祖玛玛 v0.2.1 与拉维妮娅 v0.3.1 沿用各自现有策略基线及安全公共计算层。三款可独立升级并保留其他插件，共用模块自动安装、复用兼容版本并防止降级。请保留 `.ai-addons/install.json` 恢复记录。
 
-[安装、共存与卸载](docs/installation.md) · [扩展分支适配](docs/extended-host-compatibility.md)
+Linux 在插件文件夹内运行（需要 Node.js 22+，路径换成实际游戏目录）：
+
+```sh
+sh ./install-linux.sh --game "/srv/Stronghold-Protocol"
+```
+
+当前三款 ZIP 均附带 Linux 脚本；旧版本可单独下载仓库的 [install-linux.sh](install-linux.sh)，历史附件保持不变。脚本复用现有安装器，支持自动查找目录、检查、升级及卸载，不下载或安装系统软件。
+
+[安装、共存与卸载（含 Linux）](docs/installation.md) · [扩展分支适配](docs/extended-host-compatibility.md)
 
 <details>
 <summary>安装后出现原版 AI、兼容范围与命令行</summary>

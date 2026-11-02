@@ -12,7 +12,7 @@ test('Lavinia standalone build preserves its immutable policy and independent id
   const frozen=JSON.parse(readFileSync(resolve(root,catalog.manifest)));
   assert.deepEqual(JSON.parse(readFileSync(resolve(output,'addon.json'))),frozen);
   assert.deepEqual(JSON.parse(readFileSync(resolve(root,'addons/lavinia/addon.json'))),frozen);
-  assert.equal(frozen.id,'ai-lavinia');assert.equal(frozen.version,'0.3.0');
+  assert.equal(frozen.id,'ai-lavinia');assert.equal(frozen.version,'0.3.1');
   assert.equal(frozen.policy,'sha256:'+hash(JSON.stringify(frozen.sources)));
   assert.deepEqual(Object.keys(frozen.origins),Object.keys(frozen.sources));
   assert.equal(frozen.name,'AI·拉维妮娅');

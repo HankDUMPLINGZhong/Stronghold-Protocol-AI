@@ -41,6 +41,11 @@ jobs:
           path: .cache/upstream
       - run: npm ci
         working-directory: .cache/upstream
+      - name: Verify Linux launcher installation, coexistence, upgrade and restoration
+        run: npm run test:linux
+        env:
+          SP_GAME_REPO: ${{ github.workspace }}/.cache/upstream
+          ARTURIA_TEST_REF: ${{ matrix.host }}
       - name: Verify frozen standalone releases on their supported hosts
         if: '!matrix.modern'
         run: npm run test:integration

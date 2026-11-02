@@ -26,6 +26,7 @@ test('released source snapshot retains its original provenance',()=>{
 });
 
 test('v0.3.0 freezes adopted mode-specific policies while inheriting the solo closure exactly',()=>{
+  const frozen=JSON.parse(readFileSync(resolve(root,'releases/arturia-v0.3.0.json')));
   assert.equal(frozen.version,'0.3.0');
   assert.equal(frozen.policy,'sha256:'+hash(JSON.stringify(frozen.sources)));
   assert.deepEqual(Object.keys(frozen.origins).sort(),Object.keys(frozen.sources).sort());

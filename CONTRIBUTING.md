@@ -39,6 +39,8 @@ npm run test:integration
 
 已发布v0.1.0的策略源码与清单保持不可变，构建读取`catalog.json`登记的独立冻结快照。候选改进应与已发布快照分开，不能悄悄改变已有发行包。新版本在开发验证后新增快照和清单，再更新版本登记和构建入口。
 
+Linux 入口为根目录 `install-linux.sh`，可放进现有发行 ZIP 解压目录，也可在源码目录用 `--addon` 指定 AI。`npm test` 在 POSIX 系统验证参数、路径和 Node 检查；`npm run test:linux` 使用同一 `SP_GAME_REPO`／`ARTURIA_TEST_REF` 验证真实安装、共存、升级与卸载恢复。Windows 可通过 `SP_POSIX_SHELL` 指定可用的 Git Bash。构建以 `record: true` 登记新发行时，会附带脚本并计入 `portableFiles`；之后从新发行的 portable 快照复现。现有版本的默认构建和附件保持不变，不为添加脚本重打已有版本。
+
 三款插件独立使用语义版本号。Tag 分别为 `arturia-vX.Y.Z`、`lavinia-vX.Y.Z`、`zumama-vX.Y.Z`；发行标题分别为 `【拉特兰-潘格尼尼】阿尔图罗·vX.Y.Z`、`【贾维-叙拉古】拉维妮娅·vX.Y.Z`、`【萨尔贡-佩佩】祖玛玛·vX.Y.Z`。说明末尾只放本插件的分类标记 `addon-arturia`、`addon-lavinia` 或 `addon-zumama`，用于独立版本列表的筛选。新发行同时更新[分类下载索引](RELEASES.md)。
 
 多人模式发行数据统一在一张表列两行：二人「对应 AI＋bot」、四人「对应 AI＋3bot」；不合并人数，不列全原版 bot 对照，单人数据另列。列固定为胜场/总场数、平均到达回合、本人有效核心平均层数、本人平均漏怪、本人平均兜怪。到达回合取队伍实际进入的最高回合（含失败当轮）；其余三项仅统计对应 AI 本人，按所有对局平均，提前淘汰不剔除。层数取本局结束／淘汰前仍生效的核心层数，漏怪取自家普通波联防前计数，兜怪取联防中归属本人及其召唤物的计数敌人击杀，不摊分队友和环境击杀。使用 `tools/release-multiplayer-report.mjs` 或对应具名报告工具生成表格，并保留人数、难度、固定测试集和逐局指标来源。后续多人发行沿用此口径。

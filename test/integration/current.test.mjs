@@ -15,6 +15,7 @@ import { build as legacyZumama } from '../../addons/zumama/legacy-build.mjs';
 const repo = path.resolve(import.meta.dirname, '../..'), source = process.env.SP_GAME_REPO;
 const ref = process.env.ARTURIA_TEST_REF || 'f07b8965061bbc311ad7aa815879b09264a1e47d';
 const ids = ['arturia','lavinia','zumama'], builders = {arturia,lavinia,zumama};
+const versions = ids.map(id => JSON.parse(fs.readFileSync(path.join(repo, 'catalog.json'))).strategies[id].version);
 const load = p => import(pathToFileURL(p)), json = p => JSON.parse(fs.readFileSync(p));
 const sha = b => createHash('sha256').update(b).digest('hex');
 const bundles = {};
@@ -169,7 +170,7 @@ test('released three-persona installations upgrade independently without changin
   assert.equal((await install('arturia','install',root)).upgradedFrom,'0.2.4');
   assert.equal((await install('lavinia','install',root)).upgradedFrom,'0.2.0');
   state=json(path.join(root,'.ai-addons/install.json'));
-  assert.deepEqual(ids.map(id=>state.plugins['ai-'+id].meta.version),['0.3.0','0.3.0','0.2.0']);
+  assert.deepEqual(ids.map(id=>state.plugins['ai-'+id].meta.version),versions);
   const manage=(await load(path.join(bundles.zumama,'common/install.mjs'))).install;
   const bytes=fs.readFileSync(path.join(root,'.ai-addons/install.json'));
   await assert.rejects(manage('check',root,old.zumama),/newer/);
@@ -196,7 +197,7 @@ test('latest prior Lavinia and Zumama releases upgrade directly while preserving
   assert.equal((await install('lavinia','install',root)).upgradedFrom,'0.2.2');
   state=json(path.join(root,'.ai-addons/install.json'));
   assert.deepEqual(peerSnapshot('arturia'),arturiaBefore);assert.deepEqual(peerSnapshot('zumama'),zumamaBefore);
-  assert.deepEqual(ids.map(id=>state.plugins['ai-'+id].meta.version),['0.3.0','0.3.0','0.2.0']);
+  assert.deepEqual(ids.map(id=>state.plugins['ai-'+id].meta.version),versions);
   const journal=fs.readFileSync(path.join(root,'.ai-addons/install.json'));
   for(const id of ['lavinia','zumama'])await assert.rejects((await load(path.join(bundles[id],'common/install.mjs'))).install('check',root,old[id]),/newer/);
   assert.deepEqual(fs.readFileSync(path.join(root,'.ai-addons/install.json')),journal);
@@ -216,7 +217,7 @@ test('Arturia v0.2.6 upgrades directly preserving current peers and inherited mo
   assert.equal((await install('arturia','install',root)).upgradedFrom,'0.2.6');
   assert.deepEqual(snapshot(root,peerPaths),peerBefore);
   state=json(path.join(root,'.ai-addons/install.json'));
-  assert.deepEqual(ids.map(id=>state.plugins['ai-'+id].meta.version),['0.3.0','0.3.0','0.2.0']);
+  assert.deepEqual(ids.map(id=>state.plugins['ai-'+id].meta.version),versions);
   const adapter=await load(path.join(root,'server/match/arturia/index.js'));
   for(const [mode,difficulty,n,expected]of [
     ['solo','ABYSS',1,'team28-vision-difficulty'],['coop','HARD',2,'team28-vision-difficulty'],

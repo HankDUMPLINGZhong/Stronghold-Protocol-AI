@@ -1,10 +1,56 @@
 # 安装、共存和升级
 
-关闭游戏服务，解压对应 ZIP，把插件文件夹放到游戏根目录或便携版启动脚本旁，双击“安装插件.bat”。完成后重启服务并刷新浏览器。仅房主需要安装。
+仅房主需要安装。Windows：关闭游戏服务，解压对应 ZIP，把插件文件夹放到游戏根目录或便携版启动脚本旁，双击“安装插件.bat”。完成后重启服务并刷新浏览器。
+
+## Linux 安装
+
+准备 Node.js 22 或更高版本，先用 `node --version` 确认。游戏本体应已完成安装，并属于[已验证的宿主版本](../compatibility.json)。安装、升级和卸载前，先停止对应的游戏服务；脚本不会替你停止或重启服务。
+
+1. 下载所需 AI 的发行 ZIP 并解压，进入包含 `install.mjs`、`addon.json` 的插件文件夹。
+2. 当前版本随包附带 `install-linux.sh`；旧版本可将仓库根目录的 [install-linux.sh](../install-linux.sh) 下载到该文件夹。历史附件保持不变。
+3. 以运行游戏且有权写入游戏目录的用户执行，替换实际路径：
+
+```sh
+sh ./install-linux.sh --game "/srv/Stronghold-Protocol"
+```
+
+无需 `chmod`，也无需以 root 运行。脚本使用游戏目录或其上一级的 `node/bin/node`、`node/node`，其次查找 PATH 中的 `node`；都必须满足 Node.js 22+。可用 `NODE_BIN="/opt/node/bin/node" sh ./install-linux.sh --game "/srv/Stronghold-Protocol"` 明确指定可执行文件。
+
+游戏路径可以包含空格、中文，也可以指向包含 `app/` 的便携包外层目录。插件文件夹若已放在游戏目录或启动脚本旁，可执行 `sh ./install-linux.sh` 自动查找；有多个游戏副本时建议使用 `--game` 明确指定。成功后，从安装目标目录按原方式启动游戏服务，并刷新浏览器添加精英干员。
+
+检查、直接升级、卸载当前这一款插件：
+
+```sh
+sh ./install-linux.sh --mode check --game "/srv/Stronghold-Protocol"
+sh ./install-linux.sh --mode install --game "/srv/Stronghold-Protocol"
+sh ./install-linux.sh --mode uninstall --game "/srv/Stronghold-Protocol"
+```
+
+升级使用新版插件文件夹执行 `install`，其他已安装 AI 和兼容公共模块会保留。`check` 只校验，不修改游戏。脚本沿用原安装器的兼容、完整性及回滚检查，报错时不绕过校验。卸载也应使用对应插件的原解压文件夹；保留游戏中的 `.ai-addons/install.json` 恢复记录。
+
+没有脚本时，也可以在插件文件夹直接执行：
+
+```sh
+node ./install.mjs check "/srv/Stronghold-Protocol"
+node ./install.mjs install "/srv/Stronghold-Protocol"
+node ./install.mjs uninstall "/srv/Stronghold-Protocol"
+```
+
+这些直接调用 Node 的命令应指向实际包含 `server/`、`shared/`、`package.json` 的游戏目录，便携包通常为 `app/`。
+
+若下载的是整个源码仓库，在仓库根目录显式选择 AI；三款独立执行，可任意顺序安装：
+
+```sh
+sh ./install-linux.sh --addon arturia --game "/srv/Stronghold-Protocol"
+sh ./install-linux.sh --addon lavinia --game "/srv/Stronghold-Protocol"
+sh ./install-linux.sh --addon zumama --game "/srv/Stronghold-Protocol"
+```
+
+源码入口也接受 `--mode check`、`--mode uninstall`。参数说明见 `sh ./install-linux.sh --help`。脚本不联网，不自动下载 Node.js 或游戏，不修改系统服务。
 
 ## 当前版本
 
-图图 v0.2.6、拉维妮娅 v0.3.0、祖玛玛 v0.2.0 均使用共用管理器，可任意顺序安装。升级或卸载一款会保留其他款；原有旧版安装记录可自动接入。每款仍有 `addons/<名字>/` 下的双击入口。
+图图 v0.3.1、拉维妮娅 v0.3.1、祖玛玛 v0.2.1 均使用共用管理器，可任意顺序安装。升级或卸载一款会保留其他款；原有旧版安装记录可自动接入。每款仍有 `addons/<名字>/` 下的双击入口。
 
 安装记录位于 `.ai-addons/install.json`。安装器先校验全部路径与文件，再提交事务；失败时回滚，意外中断时用同一安装器重试恢复。手改文件、版本降级、同版本不同内容或不兼容底层会拒绝覆盖。不要删除恢复记录强行安装。移除最后一款时恢复宿主原文件字节。
 
